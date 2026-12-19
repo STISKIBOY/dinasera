@@ -6,9 +6,9 @@ Web latihan tes masuk sekolah kedinasan (Polstat STIS, PKN STAN, IPDN) dan CPNS.
 
 ## Isi repo ini
 
-Repo ini hanya berisi **tampilan halaman publik** Dinasera dalam bentuk HTML statis: halaman pilih tujuan, halaman sekolah, paket, masuk/daftar, dan halaman kebijakan. Kode server, database, bank soal, dan sistem pembayaran tidak disertakan.
+Repo ini hanya berisi **tampilan halaman publik** Dinasera dalam bentuk HTML statis: halaman pilih tujuan, halaman tiap sekolah, paket, serta masuk dan daftar. Kode server, database, bank soal, dan sistem pembayaran tidak disertakan.
 
-Karena statis, form masuk, daftar, dan pembayaran di sini tidak aktif.
+Karena statis, form masuk dan daftar di sini tidak mengirim apa pun.
 
 ## Yang saya kerjakan
 

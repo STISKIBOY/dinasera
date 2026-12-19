@@ -1,0 +1,62 @@
+.ds {
+
+  --bg: #FBFAF7;
+  --surface: #FFFFFF;
+  --surface-2: #F5F3EE;
+  --ink: #111318;
+  --ink-2: #4B4F58;
+  --ink-3: #666A73;
+  --line: #E7E4DC;
+  --line-2: #D6D2C8;
+
+  --accent: #14B8DD;
+  --accent-ink: #00708F;
+  --accent-tint: #E2F5FA;
+
+  --stan: #FFC21A; --stan-tint: #FFF1C9; --stan-ink: #7A5600;
+  --ipdn: #B4A3FF; --ipdn-tint: #EEEAFF; --ipdn-ink: #4E3BB0;
+  --cpns: #7FBFA4; --cpns-tint: #E5F1EA; --cpns-ink: #2F6B52;
+
+  --link: #2447F0;
+  --focus: #2447F0;
+  --ok: #0F7A45;   --ok-tint: #E4F3EA;
+  --no: #B8352B;   --no-tint: #FBE9E6;
+  --warn: #9A5600; --warn-tint: #FFF3D9;
+
+  --font: "Mona Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --fs-display: clamp(2.25rem, 1.55rem + 2.6vw, 3.75rem);
+  --fs-h1: clamp(1.875rem, 1.45rem + 1.6vw, 2.75rem);
+  --fs-h2: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  --fs-h3: 1.25rem;
+  --fs-lg: 1.125rem;
+  --fs-body: 1rem;
+  --fs-sm: .875rem;
+  --fs-xs: .8125rem;
+  --fs-label: .75rem;
+  --lh-tight: 1.06;
+  --lh-snug: 1.25;
+  --lh-body: 1.6;
+  --tr-display: -.035em;
+  --tr-heading: -.022em;
+  --tr-label: .06em;
+
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 20px; --s-6: 24px;
+  --s-8: 32px; --s-10: 40px; --s-12: 48px; --s-16: 64px; --s-20: 80px; --s-24: 96px;
+  --section: clamp(56px, 4rem + 3vw, 112px);
+
+  --r-sm: 8px; --r-md: 12px; --r-lg: 16px; --r-xl: 24px; --r-pill: 999px;
+  --sh-1: 0 1px 2px rgba(17, 19, 24, .05);
+  --sh-2: 0 1px 2px rgba(17, 19, 24, .04), 0 12px 32px -16px rgba(17, 19, 24, .18);
+  --sh-3: 0 2px 6px rgba(17, 19, 24, .04), 0 32px 64px -28px rgba(17, 19, 24, .30);
+
+  --d-1: 120ms; --d-2: 200ms; --d-3: 320ms; --d-4: 480ms;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --ease-io: cubic-bezier(.65, 0, .35, 1);
+
+  --container: 1160px;
+  --container-narrow: 760px;
+  --gutter: clamp(20px, 3vw + 8px, 40px);
+  --nav-h: 64px;
+}
+@media (max-width: 599px) { .ds { --nav-h: 56px; } }

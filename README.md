@@ -24,7 +24,6 @@ Karena statis, form masuk dan daftar di sini tidak mengirim apa pun.
 ```
 index.html              pilih sekolah tujuan
 tujuan-*.html           halaman per sekolah dan per tahap
-kedinasan/              daftar dan detail program kedinasan
 paket.html              paket dan harga
 masuk.html, daftar.html
 assets/css, assets/js, assets/fonts
